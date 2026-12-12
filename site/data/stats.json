@@ -1,8 +1,8 @@
 {
-  "total_papers": 34916,
-  "total_authors": 127926,
+  "total_papers": 34976,
+  "total_authors": 128124,
   "total_topics": 5666,
-  "total_gaps": 121,
+  "total_gaps": 124,
   "total_labs": 18,
   "total_universities": 28,
   "papers_by_venue": {
@@ -46,7 +46,7 @@
     "COLING": 37,
     "EACL": 48,
     "WSDM": 6,
-    "arXiv": 9916,
+    "arXiv": 9976,
     "VLDBJ": 1,
     "CSUR": 2,
     "CHI": 6
@@ -59,40 +59,40 @@
     "pmlr": 3867,
     "cvf": 3643,
     "semantic_scholar": 1927,
-    "arxiv": 9916
+    "arxiv": 9976
   },
   "difficulty_distribution": {
-    "L2": 13600,
-    "L4": 4208,
-    "L1": 8458,
-    "L3": 8650
+    "L2": 13632,
+    "L4": 4205,
+    "L1": 8428,
+    "L3": 8711
   },
   "paper_type_distribution": {
-    "systems": 8600,
-    "methods": 14556,
-    "theory": 3817,
-    "dataset": 3562,
-    "benchmark": 4060,
+    "systems": 8629,
+    "methods": 14584,
+    "theory": 3832,
+    "dataset": 3568,
+    "benchmark": 4041,
     "empirical": 46,
-    "survey": 82,
-    "negative_result": 94,
+    "survey": 88,
+    "negative_result": 89,
     "position": 89,
-    "tutorial": 2,
-    "replication": 8
+    "tutorial": 1,
+    "replication": 9
   },
   "papers_by_year": {
-    "2020": 84,
+    "2020": 83,
     "2021": 288,
-    "2022": 1161,
-    "2023": 1938,
-    "2024": 2848,
-    "2025": 7535,
-    "2026": 21062
+    "2022": 1159,
+    "2023": 1940,
+    "2024": 2853,
+    "2025": 7542,
+    "2026": 21111
   },
   "gaps_by_type": {
     "starter": 34,
     "pattern": 10,
-    "explicit": 77
+    "explicit": 80
   },
-  "generated_at": "2026-12-11T22:52:03.028653+00:00"
+  "generated_at": "2026-12-12T21:30:23.926132+00:00"
 }
