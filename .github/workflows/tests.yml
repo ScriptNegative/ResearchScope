@@ -28,7 +28,7 @@ jobs:
             backend/requirements.txt
 
       - name: Install dependencies
-        run: pip install -r requirements.txt -r backend/requirements.txt pytest
+        run: pip install -r requirements.txt -r backend/requirements.txt pytest "tinydb>=4"
 
       - name: Run tests
         run: python -m pytest tests/ -v --tb=short

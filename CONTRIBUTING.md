@@ -51,9 +51,10 @@ pip install -r requirements.txt -r backend/requirements.txt pytest
 python -m pytest tests/ -q
 ```
 
-`tests/test_storage.py` covers the CLI prototype and is skipped when `tinydb` is missing. To run
-it too, install the prototype with `pip install -e ".[dev]"`. Note that `pip install -e .` installs only the
-`researchscope/` prototype, not the pipeline's dependencies.
+CI installs `tinydb>=4` to run the prototype storage tests. Local runs skip
+`tests/test_storage.py` when TinyDB is missing. To include it, run
+`pip install "tinydb>=4"` after installing the requirements above.
+`pip install -e .` only installs the prototype and its dependencies.
 
 ### 4. Branch
 
